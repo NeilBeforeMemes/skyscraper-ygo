@@ -135,3 +135,6 @@ dist
 
 # db
 db/
+
+# Go build output
+go/go
